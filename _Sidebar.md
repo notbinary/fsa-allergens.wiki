@@ -12,8 +12,8 @@
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 
-**Service**
-- [Service overview](Service-overview)
+**Context**
+- [Service overview](Current-landscape-and-ecosystem)
 - [Service context](Service-context)
 - [Governance overview](Governance-overview)
 - [Mission, vision & goals](Mission,-vision-&-goals)
