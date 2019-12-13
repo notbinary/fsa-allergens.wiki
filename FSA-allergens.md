@@ -1,4 +1,4 @@
-# Service Title
+# Report an allergic reaction to food
 
 <img src="https://github.com/notbinary/discovery-template/blob/master/Assets/DiscoveryLogo.png" width=120px/>
 
