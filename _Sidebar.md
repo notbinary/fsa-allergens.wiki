@@ -13,7 +13,7 @@
 - [Moving to Alpha](Moving-to-alpha)
 
 **Context**
-- [Service overview](Current-landscape-and-ecosystem)
+- [Current landscape and ecosystem](Current-landscape-and-ecosystem)
 - [Service context](Service-context)
 - [Governance overview](Governance-overview)
 - [Mission, vision & goals](Mission,-vision-&-goals)
