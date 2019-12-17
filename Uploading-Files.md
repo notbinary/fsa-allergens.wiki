@@ -38,11 +38,17 @@ Now go ahead and finish cloning the repository as per the documentation. The cha
 
 ## Uploading files
 
-Open the folder you cloned the repository to in Finder. You should see a bunch of `.md` files. These are wiki pages. If you don't see an `uploads` folder, go ahead and create one.
+Open the folder you cloned the repository into, using Finder. You should see a bunch of `.md` files. These are wiki pages. If you don't see an `uploads` folder, go ahead and create one.
 
-Put the image or file you'd like to upload in the uploads folder.
+Put the image or file you'd like to upload in the uploads folder. It's simplest if you name your file using an `all-lowercase-with-dashes.jpg` naming convention.
 
 In GitHub Desktop, you should be able to "add" the file, "commit" it to your copy of the repository and then "push" (upload) the change to GitHub.
+
+## Linking files and images
+
+To create an image link to a file called `my-diagram.jpg`, use the following code in the markdown of the wiki page:
+
+    ![Alt Text](my-diagram.jpg)
 
 ## Command-line
 
