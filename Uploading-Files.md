@@ -8,7 +8,7 @@ A couple of things worth noting to help you step through the documentation:
 
  * You'll be using GitHub.com, not GitHub Enterprise, so you can skip over Enterprise instructions.
  * You most likely won't be using two-factor authentication (unless you've chosen to enable it yourself) so you can skip over 2FA instructions.
- * Some places in the documentation talk about creating a "branch" or a "pull request". This is more advanced than we need for uploading a file to a wiki.
+ * Some places in the documentation talk about creating a "branch" or a "pull request". This is more advanced than we need for uploading a file to a wiki, so those instructions can be skipped.
 
 ## Getting started
 
