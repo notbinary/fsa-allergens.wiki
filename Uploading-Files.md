@@ -1,6 +1,8 @@
 ## GitHub desktop
 
-GitHub Help has some good [documentation on using GitHub desktop](https://help.GitHub.com/en/desktop/getting-started-with-GitHub-desktop). A couple of things worth noting to help you step through the documentation:
+GitHub Desktop is an application for working with repositories. We'll be using it to work with the wiki repositories. GitHub Help has some good [documentation on GitHub desktop](https://help.GitHub.com/en/desktop/getting-started-with-GitHub-desktop). This page gives you pointers to the relevant documentation pages and additional steps for accessing a wiki repository, which is a slightly different process from accessing a "main" repository. We won't need to use the main repository, only the wiki repository.
+
+A couple of things worth noting to help you step through the documentation:
 
  * You'll be using GitHub.com, not GitHub Enterprise, so you can skip over Enterprise instructions.
  * You most likely won't be using two-factor authentication (unless you've chosen to enable it yourself) so you can skip over 2FA instructions.
