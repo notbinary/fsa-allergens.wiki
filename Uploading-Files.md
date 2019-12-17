@@ -48,7 +48,11 @@ In GitHub Desktop, you should be able to "add" the file, "commit" it to your cop
 
 To create an image link to a file called `my-diagram.jpg`, use the following code in the markdown of the wiki page:
 
-    ![Alt Text](my-diagram.jpg)
+    ![Alt Text](uploads/my-diagram.jpg)
+
+To link to a file called `my-file.pdf`, use a standard link in the markdown of the wiki page:
+
+    [Link Text](uploads/my-file.pdf)
 
 ## Command-line
 
