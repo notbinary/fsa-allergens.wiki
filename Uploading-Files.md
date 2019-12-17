@@ -22,7 +22,7 @@ Here are the main documentation pages you'll need to get GitHub Desktop up and r
 
 The Git term for downloading a repository is "cloning". This means you'll create your own local copy of a repository to work with and then synchronise changes back to GitHub. 
 
-Here's the documentation on cloning a repository (also known as "repo"), but you'll need to make some adjustments to clone the wiki repository:
+Here's the documentation on cloning a repository (also known as "repo"), but you'll need to make some adjustments in these steps to clone the wiki repository. We'll cover the adjustments below:
 
  * https://help.github.com/en/desktop/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop
 
