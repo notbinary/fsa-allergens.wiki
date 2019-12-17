@@ -1,0 +1,59 @@
+## GitHub desktop
+
+GitHub Help has some good [documentation on using GitHub desktop](https://help.GitHub.com/en/desktop/getting-started-with-GitHub-desktop). A couple of things worth noting to help you step through the documentation:
+
+ * You'll be using GitHub.com, not GitHub Enterprise, so you can skip over Enterprise instructions.
+ * You most likely won't be using two-factor authentication (unless you've chosen to enable it yourself) so you can skip over 2FA instructions.
+ * Some places in the documentation talk about creating a "branch" or a "pull request". This is more advanced than we need for uploading a file to a wiki.
+
+## Getting started
+
+Here are the main documentation pages you'll need to get GitHub Desktop up and running:
+
+ * Installing GitHub Desktop: https://help.github.com/en/desktop/getting-started-with-github-desktop/installing-github-desktop
+ * Authenticating to GitHub: https://help.github.com/en/desktop/getting-started-with-github-desktop/authenticating-to-github
+ * Configure your details: https://help.github.com/en/desktop/getting-started-with-github-desktop/configuring-git-for-github-desktop
+
+## Downloading the wiki
+
+The Git term is "cloning a repository". Here's the documentation on cloning a repository (also known as "repo"), but you'll need to make some adjustments to clone the wiki repository:
+
+ * https://help.github.com/en/desktop/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop
+
+When you're about to clone the repository, you'll need to tweak the URL to add `.wiki` at the end. So if the URL looks like this:
+
+ * https://github.com/notbinary/fsa-allergens
+
+You'll need to change it to:
+
+ * https://github.com/notbinary/fsa-allergens.wiki
+
+Now go finish cloning the repository as per the documentation. Make a note of the folder you clone it to.
+
+## Uploading files
+
+Open the folder you cloned the repository to in Finder. You should see a bunch of `.md` files. These are wiki pages. If you don't see an `uploads` folder, go ahead and create one.
+
+Put the image or file you'd like to upload in the uploads folder.
+
+In GitHub Desktop, you should be able to "add" the file, "commit" it to your copy of the repository and then "push" (upload) the change to GitHub.
+
+## Command-line
+
+If you're familiar with using Git on the command-line, you can clone the wiki repository directly. You'll need to tweak the repository address to add `.wiki` just before `.git` at the end of the repo url.
+
+For example:
+
+    https://github.com/notbinary/fsa-allergens.git
+
+becomes:
+
+    https://github.com/notbinary/fsa-allergens.wiki.git
+
+Or, for ssh:
+
+    git@github.com:notbinary/fsa-allergens.git
+
+becomes:
+
+    git@github.com:notbinary/fsa-allergens.wiki.git
