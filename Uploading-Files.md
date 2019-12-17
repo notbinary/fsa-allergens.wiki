@@ -34,7 +34,7 @@ You'll need to change it to:
 
  * https://github.com/notbinary/fsa-allergens.wiki
 
-Now go finish cloning the repository as per the documentation. Make a note of the folder you clone it to.
+Now go ahead and finish cloning the repository as per the documentation. The change above means you'll clone the wiki repo, rather than the "main" repo. Make a note of the folder you clone the repo into.
 
 ## Uploading files
 
