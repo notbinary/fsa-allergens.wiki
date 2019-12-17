@@ -1,6 +1,6 @@
 ## GitHub desktop
 
-GitHub Desktop is an application for working with repositories. We'll be using it to work with the wiki repositories. GitHub Help has some good [documentation on GitHub desktop](https://help.GitHub.com/en/desktop/getting-started-with-GitHub-desktop). This page gives you pointers to the relevant documentation pages and additional steps for accessing a wiki repository, which is a slightly different process from accessing a "main" repository. We won't need to use the main repository, only the wiki repository.
+GitHub Desktop is an application for working with repositories hosted on Github. We'll be using it to work with the wiki repositories. GitHub Help has some good [documentation on GitHub desktop](https://help.GitHub.com/en/desktop/getting-started-with-GitHub-desktop). This page gives you pointers to the relevant documentation pages and additional steps for accessing a wiki repository, which is a slightly different process from accessing a "main" repository. We won't need to use the main repository, only the wiki repository.
 
 A couple of things worth noting to help you step through the documentation:
 
