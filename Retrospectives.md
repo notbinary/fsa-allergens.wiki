@@ -27,4 +27,4 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 ![screenshot_2020-01-07_at_16.12.42.png](/screenshot_2020-01-07_at_16.12.42.png) 
 
 ### Sad
-!!(uploads/2019-12-11-at-17.29.18.png)
+!![sad](uploads/2019-12-11-at-17.29.18.png)
