@@ -26,6 +26,7 @@
 - [Market analysis](Market-analysis)
 
 **Findings**
+- [User personas](User-personas)
 - [Key themes](Key-themes)
 
 **Recommendations**
