@@ -14,6 +14,7 @@
 
 **Context**
 - [Current landscape and ecosystem](Current-landscape-and-ecosystem)
+- [The reporting journey](The-reporting-journey)
 
 **User Research**
 - [Methodology](Methodology)
