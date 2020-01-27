@@ -14,8 +14,6 @@
 
 **Context**
 - [Current landscape and ecosystem](Current-landscape-and-ecosystem)
-- [Policy and legislation](Policy-and-legislation)
-- [Existing FSA initiatives](Existing-FSA-initiatives)
 
 **User Research**
 - [Methodology](Methodology)
