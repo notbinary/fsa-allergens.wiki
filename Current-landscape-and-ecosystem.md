@@ -1,4 +1,4 @@
-## What is the scale of the problem within the UK?
+## Scale of the problem within the UK
 
 * There are approximately 2 million people living with a diagnosed food allergy in the UK. 
 * It affects 2% of adults and 8% of children. 
@@ -15,7 +15,7 @@ However, there seems to be a mismatch between reporting volumes and the number i
 
 ![Uploaded file](uploads/Screenshot_2020-01-27_at_14.40.39.png) 
 
-## What is the current role of the FSA regarding food allergens?
+## The role of the FSA regarding food allergens
 
 * Act as a central competency authority - food safety authority
 * Provide centralised coordination 
