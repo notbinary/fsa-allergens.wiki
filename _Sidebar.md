@@ -20,6 +20,7 @@
 - [Methodology](Methodology)
 - [Research matrix](Research-matrix)
 - [Discussion guides](Discussion-guides)
+- [User survey](User survey)
 
 **Analysis**
 - [Data flow](Data-flow)
