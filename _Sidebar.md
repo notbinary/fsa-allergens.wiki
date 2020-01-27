@@ -5,6 +5,7 @@
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
 - [Team](Team)
 - [Principles](Principles)
+- [Methodology](Methodology)
 - [Working open](Working-open)
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
@@ -17,7 +18,6 @@
 - [The reporting journey](The-reporting-journey)
 
 **User Research**
-- [Methodology](Methodology)
 - [Research matrix](Research-matrix)
 - [Discussion guides](Discussion-guides)
 - [User survey](User-survey)
