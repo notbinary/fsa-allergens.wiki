@@ -7,6 +7,10 @@
 
 (source: The Natasha Research Foundation, https://www.food.gov.uk/sites/default/files/media/document/fifth-csa-report-allergy%20(1).pdf)
 
+However, there seems to be a mismatch between reporting volumes and the number incidents of allergic food reactions being formally reported. A sample based on research for this Discovery suggests reporting figures are low:
+
+![Uploaded file](uploads/Screenshot_2020-01-27_at_14.31.39.png)
+
 ## What is the current role of the FSA regarding food allergens?
 
 * Act as a central competency authority - food safety authority
