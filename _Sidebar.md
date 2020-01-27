@@ -18,7 +18,7 @@
 
 **User Research**
 - [Research matrix](Research-matrix)
-- [Discussion guides](Discussion-guides)
+- [Stakeholder interviews plus discussion guides](Stakeholder-interviews-plus-discussion-guides)
 - [User survey](User-survey)
 
 **Analysis**
