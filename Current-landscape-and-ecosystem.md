@@ -2,7 +2,7 @@
 
 There are approximately 2 million people living with a diagnosed food allergy in the UK. It affects 2% of adults and 8% of children. 
 
-(source: 1. The Natasha Research Foundation 2. https://www.food.gov.uk/sites/default/files/media/document/fifth-csa-report-allergy%20(1).pdf
+(source: The Natasha Research Foundation, https://www.food.gov.uk/sites/default/files/media/document/fifth-csa-report-allergy%20(1).pdf
 
 
 
