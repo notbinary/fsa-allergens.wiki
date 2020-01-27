@@ -6,7 +6,6 @@
 - [Team](Team)
 - [Principles](Principles)
 - [Methodology](Methodology)
-- [Working open](Working-open)
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
