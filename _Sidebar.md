@@ -24,9 +24,11 @@
 **Analysis**
 - [Data flow](Data-flow)
 - [Stakeholder analysis](Stakeholder-analysis)
+- [User analysis](User-analysis)
 - [Market analysis](Market-analysis)
 
 **Findings**
+- [Key themes](Key-themes)
 
 **Recommendations**
 
