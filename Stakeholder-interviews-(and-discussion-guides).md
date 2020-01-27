@@ -2,7 +2,7 @@
 
 During Phase One of the Discovery the team conducted 28 formal interviews with a variety of stakeholders. Each interview last approximately 60 mins and were conducted either face to face or by telephone.
 
-![Uploaded file](uploads/Screenshot_2020-01-27_at_19.55.26.png)
+![Uploaded file](uploads/Screenshot_2020-01-27_at_19.58.32.png)
 
 ### Discussion Guides
 
