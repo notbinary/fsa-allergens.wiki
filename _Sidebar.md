@@ -9,8 +9,6 @@
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
-- [Recommendations](Recommendations)
-- [Moving to Alpha](Moving-to-alpha)
 
 **Context**
 - [Current landscape and ecosystem](Current-landscape-and-ecosystem)
@@ -31,6 +29,8 @@
 - [Key themes](Key-themes)
 
 **Recommendations**
+- [Recommendations](Recommendations)
+- [Moving to Alpha](Moving-to-alpha)
 
 
 
