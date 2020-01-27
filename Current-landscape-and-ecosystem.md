@@ -11,6 +11,10 @@ However, there seems to be a mismatch between reporting volumes and the number i
 
 ![Uploaded file](uploads/Screenshot_2020-01-27_at_14.34.39.png)
 
+## There are a number of different players involved in potentially reporting allergic reactions to food and collecting associated data
+
+![Uploaded file](uploads/Screenshot_2020-01-27_at_14.40.39.png) 
+
 ## What is the current role of the FSA regarding food allergens?
 
 * Act as a central competency authority - food safety authority
