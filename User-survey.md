@@ -16,7 +16,7 @@ The full survey results are presented in the Findings section.
 
 A basic word version of survey can be accessed below. 
 
-![User Survey](uploads/Survey.docx)
+[User Survey](uploads/Survey.docx)
 
 
 
