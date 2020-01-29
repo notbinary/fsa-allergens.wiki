@@ -14,7 +14,9 @@ There was a good balance of respondents from people living with food allergies a
 
 The full survey results are presented in the Findings section. 
 
-The survey can be accessed via the link below. 
+A basic word version of survey can be accessed below. 
+
+![User Survey](uploads/Survey.docx)
 
 
 
