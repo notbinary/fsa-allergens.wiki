@@ -9,3 +9,7 @@
 
 ## Sprint 4 (19/12/19 - 08/01/20)
 [Slides](uploads/FSA-Allergy-Discovery-Show-and-Tell-4.pdf)
+
+## Sprint 7 (27/01/20 - 05/02/20)
+[Slides](uploads/Reporting_an_allergic_reaction_to_food_-_Discovery_-_Show_and_Tell_7_1.pdf)
+
