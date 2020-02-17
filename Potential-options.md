@@ -12,7 +12,9 @@ Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtainin
 
 * Idea 4 - Similar to Idea 3, but with the creation of a new 'team' within the FSA instead of the IRU taking responsibility. 
 
-5. Create a new reporting form and host it on the existing Report A Food Problem tool to meet both user and FSA needs (and local authority needs) regarding food allergy reporting
+-----
+
+Idea 5 - Create a new reporting form and host it on the existing Report A Food Problem tool to meet both user and FSA needs (and local authority needs) regarding food allergy reporting
 
 6. FBOs sharing their information (reported to them by users) with FSA
 
