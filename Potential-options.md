@@ -2,7 +2,7 @@ Following the research and analysis undertaken for Phase One, the team concluded
 
 Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtaining data from other methods.
 
-1. Creation of a new, stand alone online reporting tool. Users report directly to the FSA. There is no triaging or investigation. 
+**Idea 1** Creation of a new, stand alone online reporting tool. Users report directly to the FSA. There is no triaging or investigation. 
 
 1. rageras
 
