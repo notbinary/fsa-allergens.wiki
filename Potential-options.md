@@ -4,13 +4,13 @@ Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtainin
 
 **(Creation of a new, FSA-owned online reporting tool)**
 
-Idea 1 - there is no triaging or investigation following the submission of a report. The data is used solely for the FSA purposes.
+* Idea 1 - there is no triaging or investigation following the submission of a report. The data is used solely for the FSA purposes.
 
-Idea 2 - there is no triaging, but individual case data is forwarded to the relevant local authority for investigation. The local authority will be responsible for informing users of any subsequent outcome relating to their case.  
+* Idea 2 - there is no triaging, but individual case data is forwarded to the relevant local authority for investigation. The local authority will be responsible for informing users of any subsequent outcome relating to their case.  
 
-Idea 3 - the FSA's existing Incident and Resilience Unit (IRU) triages all individual reports. Where relevant, cases will be forwarded to the corresponding local authority to investigate. The IRU will maintain overall responsibility for managing and co-ordinating each case. The new reporting tool will need to operate (align) within the IRU's current incident process.  
+* Idea 3 - the FSA's existing Incident and Resilience Unit (IRU) triages all individual reports. Where relevant, cases will be forwarded to the corresponding local authority to investigate. The IRU will maintain overall responsibility for managing and co-ordinating each case. The new reporting tool will need to operate (align) within the IRU's current incident process.  
 
-Idea 4 - Similar to Idea 3, but with the creation of a new 'team' within the FSA instead of the IRU taking responsibility. 
+* Idea 4 - Similar to Idea 3, but with the creation of a new 'team' within the FSA instead of the IRU taking responsibility. 
 
 5. Create a new reporting form and host it on the existing Report A Food Problem tool to meet both user and FSA needs (and local authority needs) regarding food allergy reporting
 
