@@ -4,7 +4,7 @@ Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtainin
 
 **(Creation of a new, FSA-owned online reporting tool)**
 
-* Idea 1 - Creation of a new, FSA-owned reporting tool that only collects data. There is no triaging or investigation following the submission of a report. The data is used solely for the FSA purposes.
+* Idea 1 - Creation of a new, FSA-owned reporting tool that collects data **only**. There is no triaging or investigation following the submission of a report. The data is used solely for the FSA purposes.
 
 * Idea 2 - there is no triaging, but individual case data is forwarded to the relevant local authority for investigation. The local authority will be responsible for informing users of any subsequent outcome relating to their case.  
 
