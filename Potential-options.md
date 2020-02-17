@@ -6,7 +6,7 @@ Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtainin
 
 * Idea 1 - Creation of a new, FSA-owned reporting tool that collects data **only**. There is no triaging or investigation following the submission of a report. The data is used solely for the FSA purposes.
 
-* Idea 2 - there is no triaging, but individual case data is forwarded to the relevant local authority for investigation. The local authority will be responsible for informing users of any subsequent outcome relating to their case.  
+* Idea 2 - As Idea 1, but individual case data is forwarded to the relevant local authority for investigation. The local authority will be responsible for informing users of any subsequent outcome relating to their case.  
 
 * Idea 3 - the FSA's existing Incident and Resilience Unit (IRU) triages all individual reports. Where relevant, cases will be forwarded to the corresponding local authority to investigate. The IRU will maintain overall responsibility for managing and co-ordinating each case. The new reporting tool will need to operate (align) within the IRU's current incident process.  
 
