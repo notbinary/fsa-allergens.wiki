@@ -2,6 +2,8 @@ Following the research and analysis undertaken for Phase One, the team concluded
 
 Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtaining data from other methods.
 
+Note - these ideas are not necessarily mutually exclusive i.e. FSA may decide to adopt two or more options to get the data it requires and provide a reporting tool for users.
+
 **(Creation of a new, FSA-owned online reporting tool)**
 
 * **Idea 1** - there is no triaging or investigation following the submission of a report. The data is used solely for the FSA purposes.
@@ -14,12 +16,12 @@ Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtainin
 
 * **Idea 5** - Create a new reporting form and host it on the existing 'Report A Food Problem' (RAFP) platform. This will provide a 'new', bespoke front end for users expressly for people wishing to report an **allergic reaction to food**. The back end will use the current RAFP functionality e.g. no triaging, information will be forwarded to relevant local authorities.  
 
-6. FBOs sharing their information (reported to them by users) with FSA
+* **Idea 6** - FBOs share incident data relating to allergic reactions to food (reported to them by customers) with the FSA. This would be on a voluntary basis, anonymised and unlikely to involve any data standardisation. Responsibility for following up on individual cases will remain with the FBO.
 
-7. LAs sharing their information (reported to them by users) with FSA
+* **Idea 7** - Local authorities share incident data relating to allergic reactions to food (reported to them by members of the public) with the FSA. Responsibility for following up on individual cases will remain with the LA.
 
-8. NHS sharing their information (reported to them by users) with FSA
+* **Idea 8** - NHS share patient data relating to allergic reactions to food with the FSA. This would be on a voluntary basis, anonymised and unlikely to involve any data standardisation. The FSA does not take on any responsibility for following up individual cases. 
 
-9. Conducting regular, targeted user surveys
+* **Idea 9** - Conducting regular, targeted user surveys. This could be on a planned and/or adhoc basis. Frequency to be determined. 
 
-These ideas are not necessarily mutually exclusive i.e. FSA may decide to adopt two or more options to get the data it requires and provide a reporting tool for users.
+
