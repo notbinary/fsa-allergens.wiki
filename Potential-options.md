@@ -4,7 +4,9 @@ Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtainin
 
 **Idea 1 - Creation of a new, stand alone online reporting tool.** 
 
-Users report directly to the FSA. There is no triaging or investigation. 
+* Owned and managed by the FSA. 
+* Users report directly to the FSA. 
+* There is no triaging or investigation. 
 
 1. rageras
 
