@@ -30,7 +30,7 @@
 - [Key themes](Key-themes)
 
 **Ideas**
-- [Nine ideas](Impact-assessment)
+- [Potential options](Potential-options)
 - [Impact assessment](Impact-assessment)
 
 **Recommendations**
