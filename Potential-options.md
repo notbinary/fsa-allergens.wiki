@@ -2,13 +2,19 @@ Following the research and analysis undertaken for Phase One, the team concluded
 
 Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtaining data from other methods.
 
-**Idea 1 - Creation of a new, stand alone online reporting tool.** 
+**(Creation of a new, FSA-owned online reporting tool)**
+
+Idea 1 - there is no triaging or investigation following the submission or a report. The data is used solely for the FSA purposes.
+
+Idea 2 - there is no triaging, but individual case data is automatically forwarded to the relevant local authority for investigation and informing users of any subsequent outcomes relating to their case.  
+
+Idea 3 - the FSA's existing Incident and Resilience Unit (IRU) triages all individual reports. Where relevant, cases will be forwarded to the corresponding local authority to investigate. The IRU will maintain overall responsibility for managing and co-ordinating each case. The new reporting tool will need to operate (align) within the IRU's current incident process.  
 
 * Owned and managed by the FSA. 
 * Users report directly to the FSA. 
 * There is no triaging or investigation. 
 
-1. rageras
+Idea 2 - As Idea 1, rageras
 
 5. Create a new reporting form and host it on the existing Report A Food Problem tool to meet both user and FSA needs (and local authority needs) regarding food allergy reporting
 
