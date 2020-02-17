@@ -14,7 +14,9 @@ Note - these ideas are not necessarily mutually exclusive i.e. FSA may decide to
 
 * **Idea 4** - Similar to Idea 3, but with the creation of a new 'team' within the FSA instead of the IRU taking responsibility. 
 
-* **Idea 5** - Create a new reporting form and host it on the existing 'Report A Food Problem' (RAFP) platform. This will provide a 'new', bespoke front end for users expressly for people wishing to report an **allergic reaction to food**. The back end will use the current RAFP functionality e.g. no triaging, information will be forwarded to relevant local authorities.  
+* **Idea 5** - Create a new reporting form and host it on the existing 'Report A Food Problem' (RAFP) platform. This will provide a 'new', bespoke front end for users expressly for people wishing to report an **allergic reaction to food**. The back end will use the current RAFP functionality e.g. no triaging, information will be forwarded to relevant local authorities. 
+
+**(Other ideas) **
 
 * **Idea 6** - FBOs share incident data relating to allergic reactions to food (reported to them by customers) with the FSA. This would be on a voluntary basis, anonymised and unlikely to involve any data standardisation. Responsibility for following up on individual cases will remain with the FBO.
 
