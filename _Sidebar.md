@@ -29,7 +29,7 @@
 - [User personas](User-personas)
 - [Key themes](Key-themes)
 
-**Solution ideas**
+**Options**
 - [Potential options](Potential-options)
 - [Impact assessment](Impact-assessment)
 
