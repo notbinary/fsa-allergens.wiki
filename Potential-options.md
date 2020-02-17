@@ -24,6 +24,6 @@ Note - these ideas are not necessarily mutually exclusive i.e. FSA may decide to
 
 * **Idea 8** - NHS share patient data relating to allergic reactions to food with the FSA. This would be on a voluntary basis, anonymised and unlikely to involve any data standardisation. The FSA does not take on any responsibility for following up individual cases. 
 
-* **Idea 9** - Conducting regular, targeted user surveys to obtain information in support of FSA support policy formation. This could be on a planned and/or adhoc basis. Frequency to be determined. 
+* **Idea 9** - Conducting regular, targeted user surveys to obtain information in support of FSA policy formation. This could be on a planned and/or adhoc basis. Frequency to be determined. 
 
 
