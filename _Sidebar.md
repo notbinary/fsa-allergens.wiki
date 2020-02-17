@@ -29,6 +29,10 @@
 - [User personas](User-personas)
 - [Key themes](Key-themes)
 
+**Ideas**
+- [Nine ideas](Impact-assessment)
+- [Impact assessment](Impact-assessment)
+
 **Recommendations**
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
