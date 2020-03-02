@@ -34,7 +34,7 @@
 - [Impact assessment](Impact-assessment)
 
 **Impact Assessment**
-- [Approach][Approach)
+- [Approach](Approach)
 - [Results](Results)
 
 **Recommendations**
