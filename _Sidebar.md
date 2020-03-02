@@ -31,7 +31,6 @@
 
 **Options**
 - [Potential options](Potential-options)
-- [Impact assessment](Impact-assessment)
 
 **Impact Assessment**
 - [Approach](Approach)
