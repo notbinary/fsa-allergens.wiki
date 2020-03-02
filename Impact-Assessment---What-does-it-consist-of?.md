@@ -1,6 +1,8 @@
+### Overview
+
 The impact assessment tool allows us to consider all the key contributing factors that need to be explored for each option. 
 
-The five key contributing factors were
+The five key contributing factors were:
 
 1. Design, build and maintenance
 1. Data
@@ -16,7 +18,7 @@ Ultimately, when considered together, the team were able to conclude how well ea
 * FSA
 * Local authorities
 
-**Details of the five contributing factors:**
+### Details of the five contributing factors
 
 **1. Design, build and maintenance**
 * What is the complexity and effort required to set up and run each option?
