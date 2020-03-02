@@ -1,4 +1,6 @@
-The impact assessment tool allows us to consider all the key contributing factors that need to be explored for each option. The five key contributing factors were
+The impact assessment tool allows us to consider all the key contributing factors that need to be explored for each option. 
+
+The five key contributing factors were
 
 1. Design, build and maintenance
 1. Data
@@ -6,7 +8,9 @@ The impact assessment tool allows us to consider all the key contributing factor
 1. End User Needs
 1. Other considerations
 
-Details of each of the factors are provided below. Ultimately, when considered together, the team were able to conclude how well each option met the needs of: 
+(Details of each of the factors are provided below). 
+
+Ultimately, when considered together, the team were able to conclude how well each option met the needs of: 
 
 * Users (consumers) 
 * FSA
