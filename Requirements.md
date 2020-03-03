@@ -14,7 +14,7 @@ The full business requirements can be downloaded [here](uploads/Business_Require
 
 We also created data requirements to determine the information the FSA needs for a reporting solution. In the requirements we have also drafted local authority data requirements, though these will need to be refined in the next project phase. 
 
-The data requirements can be downloaded ![here](uploads/Data_set_that_is_required_.xlsx)
+The data requirements can be downloaded [here](uploads/Data_set_that_is_required_.xlsx)
 
 ### Non-functional requirements
 
