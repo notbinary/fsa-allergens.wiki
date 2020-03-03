@@ -9,3 +9,10 @@ The key outputs from this workshop are:
 * How does FSA want to utilise the data that is captured?
 
 The full business requirements can be downloaded [here](uploads/Business_Requirements_.xlsx)
+
+### Non-functional requirements
+
+We also created non-functional requirements to support the functional business requirements. These requirements describe the 'how' the potential reporting solution will need to work. 
+
+The non-functional requirements can be downloaded [here](uploads/Non-functional_requirments_.xlsx)
+
