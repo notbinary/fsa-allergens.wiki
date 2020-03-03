@@ -22,9 +22,8 @@
 **Analysis**
 - [Data](Data)
 - [Requirements](Requirements)
-- [Stakeholder analysis](Stakeholder-analysis)
-- [User analysis](User-analysis)
-- [Market analysis](Market-analysis)
+- [User survey analysis](User-survey-analysis)
+- [Case studies](Case-studies)
 
 **Findings**
 - [User personas](User-personas)
