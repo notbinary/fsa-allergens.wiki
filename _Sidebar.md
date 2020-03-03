@@ -37,6 +37,10 @@
 - [Impact Assessment Matrix](Impact-Assessment-Matrix)
 - [Results](Results)
 
+**Design principles and concepts**
+- [Principles](Principles)
+- [Concepts](Concepte)
+
 **Recommendations**
 - [Recommendations](Recommendations)
 - [Final Report](Final-Report)
