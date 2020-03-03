@@ -38,8 +38,8 @@
 - [Results](Results)
 
 **Design**
-- [Design principles](Principles)
-- [Design concepts](Concepts)
+- [Design principles](Design-principles)
+- [Design concepts](Design-concepts)
 
 **Recommendations**
 - [Recommendations](Recommendations)
