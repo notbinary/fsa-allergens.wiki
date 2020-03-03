@@ -20,7 +20,8 @@
 - [User survey](User-survey)
 
 **Analysis**
-- [Data flow](Data-flow)
+- [Data](Data)
+- [Requirements](Requirements)
 - [Stakeholder analysis](Stakeholder-analysis)
 - [User analysis](User-analysis)
 - [Market analysis](Market-analysis)
