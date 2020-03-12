@@ -9,6 +9,7 @@
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
+- [Service assessment](Service-assessment)
 
 **Context**
 - [Current landscape and ecosystem](Current-landscape-and-ecosystem)
