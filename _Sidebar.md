@@ -4,7 +4,6 @@
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
 - [Team](Team)
 - [Principles](Principles)
-- [Methodology](Methodology)
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
