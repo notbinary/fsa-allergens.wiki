@@ -1,1 +1,1 @@
-A full analysis of the online user survey is available to view [here]([Uploaded file](uploads/Survey_1.pdf))
+A full analysis of the online user survey is available to view [here](uploads/Survey_1.pdf)
