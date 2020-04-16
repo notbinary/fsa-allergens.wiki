@@ -23,4 +23,6 @@ The FSA should also use surveys for augmenting data relating to allergic reactio
 Determining between recommendation 1 and 2 is dependent on the FSA deciding how much is wishes to get involved in the investigation part of any given incident once it has been reported (which would result in recommendation 2). This would also likely lead to better quality outcome related data. 
 
 Recommendations 3-5 should be seen as **additions** to having a dedicated reporting tool and could provide supplementary data. 
+
+Whatever the FSA chooses to do moving forward, it is also worth noting that the 'Report A Food Problem' service will need to be considered i.e. how does any potential new allergic reaction service fit in with the existing landscape of associated FSA services.
  
