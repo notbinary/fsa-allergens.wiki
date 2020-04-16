@@ -1,5 +1,4 @@
 **Discovery**
-- [Executive summary](Home)
 - [Methodology](Methodology)
 - [Timeline & ceremonies](Timeline-&-ceremonies)
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
